@@ -19,6 +19,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.PutMapping;
 
+@RestController
 public class AdminController {
 	
 	@Autowired
@@ -79,5 +80,4 @@ public class AdminController {
 	public void delete(@PathVariable Integer id) {
 		service.deleteAdmin(id);
 	}
-
 }

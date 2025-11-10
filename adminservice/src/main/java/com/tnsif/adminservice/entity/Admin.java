@@ -3,8 +3,9 @@ package com.tnsif.adminservice.entity;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
-public class AdminEntity {
-	
+@Entity
+public class Admin {
+
     // Table Schema
     @Id
     @Column(name = "id", unique = true, nullable = false)
@@ -133,5 +134,5 @@ public class AdminEntity {
 				+ ", status=" + status + ", createdAt=" + createdAt + ", phone=" + phone + ", assignedSection="
 				+ assignedSection + "]";
 	}
-
+	
 }
